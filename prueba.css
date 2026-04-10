@@ -1,0 +1,29 @@
+body{
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: beige;
+}
+ 
+a.hover{
+    color: aliceblue;
+    text-decoration: underline;
+}
+.b.focus{
+    background: fixed;
+    font: 100;
+}
+.c.first.child{
+    color: aquamarine;
+    font-size: medium;
+}
+
+.d.last-child{
+color: rgb(175,43,148);
+font-size: medium;
+}
+
+.p.first-letter{
+color: rgb(30, 45,180);
+font-size: medium;
+font-weight: 100;
+}
